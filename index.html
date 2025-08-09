@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bradford Arnold — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Literata:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="#hero" class="brand">Bradford Arnold</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#volunteer">Volunteer</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#docs">Documentation</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="hero" class="hero">
+      <div class="container hero-inner">
+        <h1 class="hero-title">Designer, maker, educator.</h1>
+        <p class="hero-sub">Heritage craft meets sustainable engineering.</p>
+        <a href="#projects" class="btn">Explore My Work</a>
+      </div>
+    </section>
+
+    <!-- What I Do -->
+    <section id="what" class="what container">
+      <p class="what-line">I teach, design, and build. I blend traditional garment craftsmanship with modern digital fabrication and sustainable systems engineering.</p>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about container section">
+      <h2>About</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <ul class="about-bullets">
+            <li><strong>Modern craft:</strong> Digital pattern drafting (Seamly2D) and CNC fabrication for wood and metal.</li>
+            <li><strong>Sustainable engineering:</strong> Low-cost aquaponics sensor suite with live pH, temp, TDS and a web dashboard.</li>
+            <li><strong>Traditional heritage:</strong> Adapting early 20th-century pattern-cutting for standardized jeans and trucker-jacket blocks.</li>
+          </ul>
+          <p class="about-paragraph">I study at the University of Texas at Arlington. In my free time I volunteer at the UTA Fab Lab, teach pattern drafting, and pursue hands-on engineering projects.</p>
+        </div>
+        <figure class="about-media">
+          <img src="assets/placeholder-about.jpg" alt="Workshop scene placeholder">
+          <figcaption>Process and teaching at the UTA Fab Lab.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Volunteer Program -->
+    <section id="volunteer" class="volunteer container section">
+      <h2>Volunteer Program</h2>
+      <p class="lead">I run a free program at the UTA Fab Lab that teaches students and faculty to draft, laser-cut, and sew jeans and jackets. This blends heritage patternmaking with modern, sustainable fabrication.</p>
+      <div class="volunteer-grid">
+        <ol class="steps">
+          <li>
+            <h3>Draft the sloper</h3>
+            <p>Use Seamly2D to create a base trouser or shirt sloper from personal measurements.</p>
+          </li>
+          <li>
+            <h3>Convert to garment pattern</h3>
+            <p>Adapt the sloper into jeans or a Type III trucker jacket using historical sources like Müller &amp; Sohn.</p>
+          </li>
+          <li>
+            <h3>Laser-cut muslin</h3>
+            <p>Export patterns and cut prototypes digitally to minimize waste and speed up cutting.</p>
+          </li>
+          <li>
+            <h3>Fit and adjust</h3>
+            <p>Sew the muslin, test fit, and refine the pattern for comfort and style.</p>
+          </li>
+          <li>
+            <h3>Cut Cone Denim</h3>
+            <p>Use sponsorship fabric to produce final pieces at no cost to students and increase access.</p>
+          </li>
+          <li>
+            <h3>Sew the final garment</h3>
+            <p>Construct and finish the garment with guidance. Document each stage for learning.</p>
+          </li>
+        </ol>
+        <div class="photo-grid">
+          <img src="assets/placeholder-1.jpg" alt="Laser cutting placeholder">
+          <img src="assets/placeholder-2.jpg" alt="Seamly2D drafting placeholder">
+          <img src="assets/placeholder-3.jpg" alt="Muslin fitting placeholder">
+          <img src="assets/placeholder-4.jpg" alt="Jeans topstitching placeholder">
+          <img src="assets/placeholder-5.jpg" alt="CNC and tools placeholder">
+          <img src="assets/placeholder-6.jpg" alt="Final garment placeholder">
+        </div>
+      </div>
+
+      <div class="sponsor-note">
+        <h3>How Cone Denim fabric will be used</h3>
+        <p>The denim will be used primarily in my volunteer program at the University of Texas at Arlington’s Fab Lab, where students and faculty learn to draft, laser-cut, and sew their own garments. Participants use Cone fabric to create a first pair of jeans or a trucker jacket, guided through every step from digital pattern drafting to final sewing. The fabric will also support future class projects and studio workshops that explore the intersection of heritage denim craftsmanship and modern making. Outside of coursework, I’ll document techniques and share patterns and videos online so makers everywhere can experiment with Cone fabrics for personal projects and independent study.</p>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects container section">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="assets/proj-aquaponics.jpg" alt="Aquaponics sensor suite placeholder">
+          <div class="card-body">
+            <h3>Aquaponics Sensor Suite</h3>
+            <p>Open-source pH/Temp/TDS monitoring with a live dashboard and 24-hour trends. Build guide coming.</p>
+            <ul class="tags">
+              <li>Hardware</li><li>Data</li><li>Education</li>
+            </ul>
+            <a class="readmore" href="#docs">Read more</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/proj-kitchen.jpg" alt="CNC-cut kitchen tools placeholder">
+          <div class="card-body">
+            <h3>CNC-Cut Kitchen Tools</h3>
+            <p>Food-safe steel knives and spatulas cut on a CNC plasma, with custom turned handles.</p>
+            <ul class="tags">
+              <li>Fabrication</li><li>Metal</li><li>Craft</li>
+            </ul>
+            <a class="readmore" href="#docs">Read more</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/proj-cloud.jpg" alt="Maple-framed cloud chamber placeholder">
+          <div class="card-body">
+            <h3>Maple-Framed Cloud Chamber</h3>
+            <p>Maple frame + upgraded Peltiers to extend observable track time and reduce plate losses.</p>
+            <ul class="tags">
+              <li>Physics</li><li>Instrumentation</li><li>Wood</li>
+            </ul>
+            <a class="readmore" href="#docs">Read more</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Documentation (videos) -->
+    <section id="docs" class="docs container section">
+      <h2>Documentation</h2>
+      <p>Videos and guides that walk through drafting, laser cutting, and sewing, written to minimize barriers and maximize retention.</p>
+      <div class="video-grid">
+        <div class="video-card">
+          <div class="video-thumb"><img src="assets/video-thumb-1.jpg" alt="Video placeholder 1"></div>
+          <div class="video-meta">
+            <h3>Front Pant Sloper in Seamly2D</h3>
+            <p>Transcript available. Video upload coming.</p>
+          </div>
+        </div>
+        <div class="video-card">
+          <div class="video-thumb"><img src="assets/video-thumb-2.jpg" alt="Video placeholder 2"></div>
+          <div class="video-meta">
+            <h3>Back Pant Sloper and Yoke</h3>
+            <p>Outline drafted. Video upload coming.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact container section">
+      <h2>Contact</h2>
+      <div class="contact-row">
+        <a class="contact-link" href="mailto:bradfordm.arnold@gmail.com">bradfordm.arnold@gmail.com</a>
+        <a class="contact-link" href="resume.pdf">Resume (PDF)</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Bradford Arnold</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
