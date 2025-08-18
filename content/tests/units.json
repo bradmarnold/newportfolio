@@ -1,0 +1,22 @@
+{
+  "units": [
+    {
+      "id": "unit-1",
+      "title": "Pattern Basics",
+      "questions": [
+        { 
+          "id": "q1", 
+          "type": "multiple-choice", 
+          "question": "Which seam is strongest for denim?", 
+          "options": ["Plain", "Felled", "Butted", "Zigzag"], 
+          "correct": 1 
+        },
+        { 
+          "id": "q2", 
+          "type": "free-response", 
+          "question": "Describe why laser nesting reduces fabric waste." 
+        }
+      ]
+    }
+  ]
+}
