@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: /newportfolio/sitemap.xml
